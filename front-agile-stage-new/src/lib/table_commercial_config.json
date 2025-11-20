@@ -1,0 +1,251 @@
+[
+  {
+    "id": 3,
+    "name": "Gestion des tarifs",
+    "icon": "",
+    "tabs": [
+      {
+        "name": "Tarifs du pôle",
+        "modal_name": "tarif",
+        "icon": "",
+        "columns": [
+          {
+            "name": "name",
+            "translated": "Nom",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "large"
+          },
+          {
+            "name": "description",
+            "translated": "Description",
+            "type": "boolean",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "large"
+          },
+          {
+            "name": "is_for_group",
+            "translated": "Groupe",
+            "type": "boolean",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "boolean",
+            "width_group": "little",
+            "modal_label": "Type de facturation",
+            "selected": [
+              { "name": "Groupe", "value": "true" },
+              { "name": "Individuel", "value": "false" }
+            ]
+          },
+          {
+            "name": "is_hourly",
+            "translated": "Horaire",
+            "type": "boolean",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "boolean",
+            "width_group": "little",
+            "modal_label": "Type de facturation",
+            "selected": [
+              { "name": "Horaire", "value": "is_hourly" },
+              { "name": "Journalier", "value": "is_daily" },
+              { "name": "Forfaitaire", "value": "is_fixed_price" }
+            ]
+          },
+          {
+            "name": "is_daily",
+            "translated": "Journalier",
+            "type": "boolean",
+            "show_on_visualisation": true,
+            "show_on_edit": false,
+            "create_input": "boolean",
+            "width_group": "little"
+          },
+          {
+            "name": "is_fixed_price",
+            "translated": "Forfaitaire",
+            "type": "boolean",
+            "show_on_visualisation": true,
+            "show_on_edit": false,
+            "create_input": "boolean",
+            "width_group": "little"
+          }
+        ],
+        "route_get": "config/price_type",
+        "route_create": "config/funders/create",
+        "route_update": "config/funders/update/",
+        "route_delete": "config/funders/delete/",
+        "active_creation": false,
+        "active_edition": false,
+        "active_status": false,
+        "active_search": false,
+        "name_sorting": false,
+        "updated_at_sorting": false
+      },
+      {
+        "name": "Frais divers du pôle",
+        "modal_name": "tarif",
+        "icon": "",
+        "columns": [
+          {
+            "name": "name",
+            "translated": "Nom",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "large"
+          },
+          {
+            "name": "selling_price",
+            "translated": "Prix de vente HT",
+            "type": "number",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "number",
+            "width_group": "little"
+          },
+          {
+            "name": "tva",
+            "translated": "TVA (%)",
+            "type": "number",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "number",
+            "width_group": "little"
+          },
+          {
+            "name": "price_type",
+            "translated": "Type de tarif",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "little"
+          },
+          {
+            "name": "remarque",
+            "translated": "Remarques",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "little"
+          },
+          {
+            "name": "updated_at",
+            "translated": "Dernière modification",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "little"
+          }
+        ],
+        "route_get": "config/price_type",
+        "route_create": "config/funders/create",
+        "route_update": "config/funders/update/",
+        "route_delete": "config/funders/delete/",
+        "active_creation": false,
+        "active_edition": false,
+        "active_status": false,
+        "active_search": true,
+        "name_sorting": true,
+        "updated_at_sorting": true
+      },
+      {
+        "name": "Mise à jour des tarifs du catalogue",
+        "modal_name": "tarif",
+        "icon": "",
+        "columns": [
+          {
+            "name": "name",
+            "translated": "Nom",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "large"
+          },
+          {
+            "name": "public",
+            "translated": "Public",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "little"
+          },
+          {
+            "name": "code",
+            "translated": "Code",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "little"
+          },
+          {
+            "name": "price_type",
+            "translated": "Type de tarif",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "little"
+          },
+          {
+            "name": "selling_price",
+            "translated": "Prix de vente HT",
+            "type": "number",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "number",
+            "width_group": "little"
+          },
+          {
+            "name": "tva",
+            "translated": "TVA (%)",
+            "type": "number",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "number",
+            "width_group": "little"
+          },
+          {
+            "name": "margin",
+            "translated": "Marge estimée",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "little"
+          },
+          {
+            "name": "updated_at",
+            "translated": "Dernière modification",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "little"
+          }
+        ],
+        "route_get": "config/price_type",
+        "route_create": "config/funders/create",
+        "route_update": "config/funders/update/",
+        "route_delete": "config/funders/delete/",
+        "active_creation": false,
+        "active_edition": false,
+        "active_status": false,
+        "active_search": false,
+        "name_sorting": false,
+        "updated_at_sorting": false
+      }
+    ]
+  }
+]

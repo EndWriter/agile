@@ -1,0 +1,35 @@
+[
+  { "id": 1, "name": "UIMM" },
+  { "id": 2, "name": "Ministère de l'Education Nationale et de la Jeunesse" },
+  {
+    "id": 3,
+    "name": "Union des Industries et Métiers de la Métallurgie (UIMM)"
+  },
+  {
+    "id": 4,
+    "name": "Ministère de l'Enseignement Supérieur et de la Recherche"
+  },
+  { "id": 5, "name": "Université Paris-Panthéon-Assas" },
+  { "id": 6, "name": "Ministère du Travail du Plein emploi et de l'Insertion" },
+  { "id": 7, "name": "CCI France" },
+  { "id": 8, "name": "Conservatoire national des arts et métiers (Cnam)" },
+  { "id": 9, "name": "Université de Reims Champagne-Ardenne (URCA)" },
+  { "id": 10, "name": "FORMATIVES" },
+  { "id": 11, "name": "Ecole Privée des Sciences Informatiques (EPSI)" },
+  { "id": 12, "name": "AFORP FORMATION (CFAI)" },
+  { "id": 13, "name": "INSCAM - GROUPE ESCCOT" },
+  {
+    "id": 14,
+    "name": "Association pour la formation au management à la gestion et à l’entrepreneuriat (AFMGE)"
+  },
+  {
+    "id": 15,
+    "name": "HAUT COMMISSARIAT DE LA REPUBLIQUE EN POLYNESIE FRANCAISE"
+  },
+  { "id": 16, "name": "CFAI de Champagne Ardenne" },
+  { "id": 17, "name": "Institut de Formation aux Affaires et à la Gestion" },
+  {
+    "id": 18,
+    "name": "Association pour le Développement de l'Insertion Professionnelle (ADIP)"
+  }
+]

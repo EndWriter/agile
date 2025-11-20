@@ -1,0 +1,27 @@
+version: "3.8"
+
+services:
+  api-agile-preprod:
+    image: ${CI_REGISTRY_IMAGE}:${CI_COMMIT_SHORT_SHA}
+    container_name: ${CONTAINER_NAME}
+    networks:
+      - traefik-public
+    environment:
+      APP_ENV: production
+      APP_KEY: ${APP_KEY}
+      DB_CONNECTION: ${DB_CONNECTION}
+      DB_HOST: ${DB_HOST}
+      DB_DATABASE: ${DB_DATABASE}
+      DB_USERNAME: ${DB_USERNAME}
+      DB_PASSWORD: ${DB_PASSWORD}
+    labels:
+      - "traefik.enable=true"
+      - "traefik.docker.network=traefik-public"
+      - "traefik.http.routers.api-preprod-catalogue-uimm-ca.entrypoints=websecure"
+      - "traefik.http.routers.api-preprod-catalogue-uimm-ca.rule=Host(`api.catalogue-pole-formation-uimm-champagne-ardenne.fr`)"
+      - "traefik.http.routers.api-preprod-catalogue-uimm-ca.service=api-preprod-catalogue-uimm-ca"
+      - "traefik.http.services.api-preprod-catalogue-uimm-ca.loadbalancer.server.port=8000"
+      - "traefik.http.routers.api-preprod-catalogue-uimm-ca.tls.certresolver=letsencrypt"
+networks:
+  traefik-public:
+    external: true

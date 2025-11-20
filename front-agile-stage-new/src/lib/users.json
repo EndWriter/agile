@@ -1,0 +1,74 @@
+[
+    {
+        "id": 1,
+        "prenom": "Réseaux",
+        "nom": "National",
+        "roleId": null
+    },
+    {
+        "id": 2,
+        "prenom": "Pôle Formation",
+        "nom": "UIMM CA",
+        "roleId": null
+    },
+    {
+        "id": 3,
+        "prenom": "Richard",
+        "nom": "Mielot",
+        "roleId": 2
+    },
+    {
+        "id": 4,
+        "prenom": "Loïc",
+        "nom": "Normand",
+        "roleId": 1
+    },
+    {
+        "id": 5,
+        "prenom": "Sandrine",
+        "nom": "Colcy",
+        "roleId": 1
+    },
+    {
+        "id": 6,
+        "prenom": "Emilie",
+        "nom": "Billey",
+        "roleId": 1
+    },
+    {
+        "id": 7,
+        "prenom": "Agnès",
+        "nom": "Colliquet",
+        "roleId": 1
+    },
+    {
+        "id": 8,
+        "prenom": "Iman",
+        "nom": "El Arif",
+        "roleId": 1
+    },
+    {
+        "id": 9,
+        "prenom": "Manoli",
+        "nom": "Raposo",
+        "roleId": 1
+    },
+    {
+        "id": 10,
+        "prenom": "Sonia",
+        "nom": "Castro",
+        "roleId": 1
+    },
+    {
+        "id": 11,
+        "prenom": "Aude",
+        "nom": "Arestier",
+        "roleId": 1
+    },
+    {
+        "id": 12,
+        "prenom": "Alexandre",
+        "nom": "Derrière",
+        "roleId": 2
+    }
+]

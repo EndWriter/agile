@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "abrege": "FI",
+        "nom": "Formation Initiale"
+    },
+    {
+        "id": 2,
+        "abrege": "FC",
+        "nom": "Formation Continue"
+    },
+    {
+        "id": 3,
+        "abrege": "DE",
+        "nom": "Demandeur d'Emploi"
+    }
+]

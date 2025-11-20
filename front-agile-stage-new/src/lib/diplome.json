@@ -1,0 +1,97 @@
+[
+  {
+    "id": 2,
+    "abrege": "Bac Pro",
+    "nom": "Baccalauréat Professionnel"
+  },
+  {
+    "id": 3,
+    "abrege": "Titre Pro",
+    "nom": "Titre Professionnel"
+  },
+  {
+    "id": 4,
+    "abrege": "Licence Pro",
+    "nom": "Licence Professionnelle"
+  },
+  {
+    "id": 5,
+    "abrege": "Bachelor",
+    "nom": null
+  },
+  {
+    "id": 6,
+    "abrege": "Ingénieur",
+    "nom": null
+  },
+  {
+    "id": 7,
+    "abrege": "MS",
+    "nom": "Master of Science"
+  },
+  {
+    "id": 8,
+    "abrege": "Master",
+    "nom": "Master reconnu par les universités"
+  },
+  {
+    "id": 9,
+    "abrege": "Mastère",
+    "nom": "Titre de niveau 7"
+  },
+  {
+    "id": 10,
+    "abrege": "CCPM",
+    "nom": "Certificat de Compétences Professionnelles de la Métallurgie"
+  },
+  {
+    "id": 11,
+    "abrege": "CQP",
+    "nom": "Certificat de Qualification Professionnelle"
+  },
+  {
+    "id": 12,
+    "abrege": "CQPM",
+    "nom": "Certificat de Qualification Paritaire de la Métallurgie"
+  },
+  {
+    "id": 13,
+    "abrege": "CQPI",
+    "nom": "CQP Interbranches"
+  },
+  {
+    "id": 14,
+    "abrege": "CS",
+    "nom": "Certification de Spécialisation"
+  },
+  {
+    "id": 15,
+    "abrege": "Ecoles UIMM",
+    "nom": "Ecole du Management ou école PSSE"
+  },
+  {
+    "id": 16,
+    "abrege": "BTS",
+    "nom": "Brevet de Technicien Supérieur"
+  },
+  {
+    "id": 17,
+    "abrege": "DCG",
+    "nom": "Diplôme de Comptabilité de de Gestion"
+  },
+  {
+    "id": 18,
+    "abrege": "DSCG",
+    "nom": "Diplôme Supérieur de Comptabilité de de Gestion"
+  },
+  {
+    "id": 19,
+    "abrege": "CAP",
+    "nom": "Certificat d'aptitude professionnelle"
+  },
+  {
+    "id": 20,
+    "abrege": "TITRE",
+    "nom": "Titre"
+  }
+]

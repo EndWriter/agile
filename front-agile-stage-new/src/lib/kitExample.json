@@ -1,0 +1,38 @@
+{
+  "title": "Présentation du Pôle Formation",
+  "pages": [
+    {
+      "type": 0,
+      "page_title_1": "Présentation du Pôle Formation",
+      "cadre_title_1": "Introduction",
+      "cadre_texte_1": "Cette section introduit le pôle formation et ses principales missions.",
+      "cadre_title_2": "Nos Valeurs",
+      "cadre_texte_2": "Nous mettons l'accent sur la qualité de l'enseignement et l'innovation pédagogique.",
+      "cadre_title_3": "Objectifs",
+      "cadre_texte_3": "Notre objectif est de former des professionnels compétents et opérationnels.",
+      "legende_image_1": "Image représentative du pôle formation",
+      "credit_image_1": "Photo par Jean Dupont",
+      "imageSrc": ["https://picsum.photos/1200/600"]
+    },
+    {
+      "type": 2,
+      "page_title_1": "Les Étapes du Parcours de Formation",
+      "cadre_title_1": "Étape 1 : Inscription",
+      "cadre_texte_1": "Les candidats doivent soumettre leur dossier d'inscription en ligne.",
+      "cadre_title_2": "Étape 2 : Sélection",
+      "cadre_texte_2": "Un comité évalue chaque dossier pour sélectionner les meilleurs profils.",
+      "cadre_title_3": "Étape 3 : Formation Initiale",
+      "cadre_texte_3": "Les apprenants suivent une formation intensive couvrant les fondamentaux du métier.",
+      "legende_cadre_3": "Exemple de session de formation",
+      "credit_cadre_3": "Photo par Alice Martin",
+      "cadre_title_4": "Étape 4 : Certification",
+      "cadre_texte_4": "Les apprenants obtiennent une certification reconnue à la fin du parcours.",
+      "legende_cadre_4": "Cérémonie de remise des diplômes",
+      "credit_cadre_4": "Photo par Bob Leroy",
+      "imageSrc": [
+        "https://picsum.photos/1400/1000",
+        "https://picsum.photos/1400/800"
+      ]
+    }
+  ]
+}

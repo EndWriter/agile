@@ -1,0 +1,129 @@
+[
+  {
+    "type": "module",
+    "nom": "0 jour ou moins",
+    "value": [0, 7]
+  },
+  {
+    "type": "module",
+    "nom": "2 ou 3 jours",
+    "value": [6, 21]
+  },
+  {
+    "type": "module",
+    "nom": "Plus de 3 jours",
+    "value": [21, 50000]
+  },
+  {
+    "type": "competence",
+    "nom": "5 jours ou moins",
+    "value": [0, 35]
+  },
+
+  {
+    "type": "competence",
+    "nom": "Entre 6 et 10 jours",
+    "value": [36, 70]
+  },
+
+  {
+    "type": "competence",
+    "nom": "Plus de 10 jours",
+    "value": [71, 50000]
+  },
+  {
+    "type": "produit",
+    "nom": "0 à 10 jours",
+    "value": [0, 72]
+  },
+  {
+    "type": "produit",
+    "nom": "11 à 30 jours",
+    "value": [72, 210]
+  },
+  {
+    "type": "produit",
+    "nom": "1 à 6 mois",
+    "value": [210, 1260]
+  },
+  {
+    "type": "produit",
+    "nom": "7 mois ou plus",
+    "value": [1260, 50000]
+  },
+  {
+    "type": "produit-search",
+    "nom": "0 à 10 jours",
+    "value": [0, 72]
+  },
+  {
+    "type": "produit-search",
+    "nom": "11 à 30 jours",
+    "value": [72, 210]
+  },
+  {
+    "type": "produit-search",
+    "nom": "1 à 6 mois",
+    "value": [210, 1260]
+  },
+  {
+    "type": "produit-search",
+    "nom": "7 mois ou plus",
+    "value": [1260, 50000]
+  },
+  {
+    "type": "formation",
+    "nom": "0 à 10 jours",
+    "value": [0, 72]
+  },
+  {
+    "type": "formation",
+    "nom": "11 à 30 jours",
+    "value": [72, 210]
+  },
+  {
+    "type": "formation",
+    "nom": "1 à 6 mois",
+    "value": [210, 1260]
+  },
+  {
+    "type": "formation",
+    "nom": "7 mois ou plus",
+    "value": [1260, 50000]
+  },
+  {
+    "type": "formation-search",
+    "nom": "0 à 10 jours",
+    "value": [0, 72]
+  },
+  {
+    "type": "formation-search",
+    "nom": "11 à 30 jours",
+    "value": [72, 210]
+  },
+  {
+    "type": "formation-search",
+    "nom": "1 à 6 mois",
+    "value": [210, 1260]
+  },
+  {
+    "type": "formation-search",
+    "nom": "7 mois ou plus",
+    "value": [1260, 50000]
+  },
+  {
+    "type": "all",
+    "nom": "0 jour ou moins",
+    "value": [0, 7]
+  },
+  {
+    "type": "all",
+    "nom": "1 à 10 jours",
+    "value": [7, 72]
+  },
+  {
+    "type": "all",
+    "nom": "Plus de 10 jours",
+    "value": [73, 50000]
+  }
+]

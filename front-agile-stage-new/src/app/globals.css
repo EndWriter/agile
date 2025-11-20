@@ -1,0 +1,326 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* Variables */
+body {
+  --sb-track-color: #f3f3f3;
+  --sb-thumb-color: #146187;
+  --sb-size: 13px;
+  scroll-behavior: smooth;
+}
+
+/* CHROME, SAFARI, EDGE */
+body::-webkit-scrollbar {
+  width: var(--sb-size);
+  height: var(--sb-size); /* Pour la barre de défilement horizontale */
+}
+
+body::-webkit-scrollbar-track {
+  background: var(--sb-track-color);
+  border-radius: 90px !important;
+}
+
+body::-webkit-scrollbar-thumb {
+  background: var(--sb-thumb-color);
+  border-radius: 90px !important;
+  border: 2px solid var(--sb-track-color);
+}
+
+body::-webkit-scrollbar-thumb:hover {
+  background: darken(var(--sb-thumb-color), 10%);
+}
+
+body::-webkit-scrollbar-thumb:active {
+  background: darken(var(--sb-thumb-color), 20%);
+}
+
+/* MOZILLA FIREFOX */
+body {
+  scrollbar-color: var(--sb-thumb-color) var(--sb-track-color);
+  scrollbar-width: var(
+    --sb-size
+  ); /* Utilise la taille de la barre de défilement définie */
+}
+
+#pdf-container {
+  display: grid !important;
+  justify-content: center !important;
+}
+
+div,
+span,
+li {
+  scroll-margin-top: 45vh;
+}
+
+/* INTERNET EXPLORER (Pas de support pour les barres de défilement personnalisées) */
+
+/* OPERA */
+body::-webkit-scrollbar {
+  width: var(--sb-size);
+  height: var(--sb-size); /* Pour la barre de défilement horizontale */
+}
+
+body::-webkit-scrollbar-track {
+  background: var(--sb-track-color);
+  border-radius: 11px;
+}
+
+body::-webkit-scrollbar-thumb {
+  background: var(--sb-thumb-color);
+  border-radius: 11px;
+  border: 2px solid var(--sb-track-color);
+}
+
+body::-webkit-scrollbar-thumb:hover {
+  background: darken(var(--sb-thumb-color), 10%);
+}
+
+body::-webkit-scrollbar-thumb:active {
+  background: darken(var(--sb-thumb-color), 20%);
+}
+
+/* Utilisation de la propriété @supports pour les navigateurs ne supportant pas ::-webkit-scrollbar */
+@supports not (selector(::-webkit-scrollbar)) {
+  body {
+    scrollbar-color: var(--sb-thumb-color) var(--sb-track-color);
+  }
+}
+
+.hide-sidebar {
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+.hide-sidebar::-webkit-scrollbar {
+  display: none;
+}
+
+@font-face {
+  font-family: "icomoon";
+  src: url("/fonts/icomoon.ttf?h3b8we") format("truetype"),
+    url("/fonts/icomoon.woff?h3b8we") format("woff"),
+    url("/fonts/icomoon.svg?h3b8we#icomoon") format("svg");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+i {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: "icomoon" !important;
+  speak: none;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.rounded-checkbox {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  vertical-align: middle;
+  border: 2px solid #424242;
+  appearance: none;
+  -webkit-appearance: none;
+  outline: none;
+  cursor: pointer;
+  background-color: white;
+  position: relative;
+}
+
+.rounded-checkbox:checked {
+  background-color: white;
+  border-color: #424242;
+}
+
+.rounded-checkbox:checked::after {
+  content: "";
+  background-color: #424242;
+  border-radius: 50%;
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/** MULTISELECT **/
+
+#search_input {
+  field-sizing: content;
+}
+
+.multiSelectContainer {
+  border: none !important;
+}
+
+.chip {
+  background-color: #199fe2 !important;
+}
+
+.multiSelectContainer li:hover {
+  background: #199fe2 !important;
+}
+
+/** ROUNDED INPUT **/
+
+.checkbox-round {
+  width: 1.3em;
+  height: 1.3em;
+  background-color: white;
+  border-radius: 50%;
+  vertical-align: middle;
+  border: 1px solid #ddd;
+  appearance: none;
+  -webkit-appearance: none;
+  outline: none;
+  cursor: pointer;
+}
+
+.checkbox-round:checked {
+  background-color: gray;
+}
+
+/* TEXT SHADOW */
+
+.text-shadow-blue-1 {
+  color: #ffffff;
+  text-shadow: 2px 2px 0 #199fe2, 2px -2px 0 #199fe2, -2px 2px 0 #199fe2,
+    -2px -2px 0 #199fe2, 2px 0px 0 #199fe2, 0px 2px 0 #199fe2,
+    -2px 0px 0 #199fe2, 0px -2px 0 #199fe2;
+}
+
+.text-shadow-blue-3 {
+  color: #ffffff;
+  text-shadow: 2px 2px 0 #146187, 2px -2px 0 #146187, -2px 2px 0 #146187,
+    -2px -2px 0 #146187, 2px 0px 0 #146187, 0px 2px 0 #146187,
+    -2px 0px 0 #146187, 0px -2px 0 #146187;
+}
+
+.text-shadow-gray-2 {
+  color: #ffffff;
+  text-shadow: 2px 2px 0 #b4b4b4, 2px -2px 0 #b4b4b4, -2px 2px 0 #b4b4b4,
+    -2px -2px 0 #b4b4b4, 2px 0px 0 #b4b4b4, 0px 2px 0 #b4b4b4,
+    -2px 0px 0 #b4b4b4, 0px -2px 0 #b4b4b4;
+}
+
+.login-btn {
+  cursor: pointer;
+  display: flex;
+}
+
+/* Animation de base pour déplacer vers la droite */
+@keyframes move-right {
+  from {
+    transform: translateX(-20px);
+  }
+  to {
+    transform: translateX(60px); /* Déplacer de 30px vers la droite */
+  }
+}
+
+/* Appliquer l'animation à chaque partie */
+.login-btn:hover .body-left-arm-right-foot {
+  animation: move-right 2s ease-in-out infinite alternate; /* Boucle infinie avec un effet alterné */
+}
+
+.login-btn:hover .right-arm {
+  animation: move-right 2s ease-in-out infinite alternate 0s; /* Décalage de 0.2s pour un effet de coordination */
+}
+
+.login-btn:hover .head {
+  animation: move-right 2s ease-in-out infinite alternate 0.05s; /* Décalage de 0.4s */
+}
+
+.login-btn:hover .left-leg {
+  animation: move-right 2s ease-in-out infinite alternate 0s; /* Décalage de 0.6s */
+}
+
+.ck .ck-powered-by {
+  display: none !important;
+}
+
+.first-row {
+  animation: appear 1.5s ease-in-out infinite;
+}
+
+.second-row {
+  animation: appear 1.5s ease-in-out 0.1s infinite;
+}
+
+.third-row {
+  animation: appear 1.5s ease-in-out 0.2s infinite;
+}
+
+.moving-element {
+  animation: moveToCenter 2s ease-in-out forwards;
+}
+
+@keyframes moveToCenter {
+  0% {
+    transform: scaleX(0.9) scaleY(0.3);
+  }
+
+  100% {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+@keyframes appear {
+  0% {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TEST CSS checkbox */
+
+/* Cache l'input original */
+.checkbox {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  width: 17px;
+  height: 17px;
+  border: 2px solid #424242;
+  border-radius: 4px;
+  background-color: #e4e3e2;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.checkbox:checked {
+  background-color: #e4e3e2;
+  border-color: #424242;
+}
+
+.checkbox:checked::after {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 0px;
+  width: 6px;
+  height: 10px;
+  border: solid #424242;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.checkbox:focus {
+  outline: none;
+  box-shadow: 0 0 0 6px rgba(152, 153, 155, 0.3);
+}

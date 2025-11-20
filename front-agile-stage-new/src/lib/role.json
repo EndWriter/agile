@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "nom": "Référent commercial",
+        "abrege": "RC"
+    },
+    {
+        "id": 2,
+        "nom": "Ingénieur pédagogique",
+        "abrege": "Inge"
+    }
+]

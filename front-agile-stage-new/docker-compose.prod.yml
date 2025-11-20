@@ -1,0 +1,18 @@
+services:
+  catalogue-uimm-ca-prod:
+    image: ${CI_REGISTRY_IMAGE}:${CI_COMMIT_SHORT_SHA}
+    container_name: ${CONTAINER_NAME}
+    networks:
+      - traefik-public
+    labels:
+      - "traefik.enable=true"
+      - "traefik.docker.network=traefik-public"
+      - "traefik.http.routers.agile-catalogue-uimm-ca.entrypoints=websecure"
+      - "traefik.http.routers.agile-catalogue-uimm-ca.rule=Host(`catalogue.formation-industries-ca.fr`)"
+      - "traefik.http.routers.agile-catalogue-uimm-ca.service=agile-catalogue-uimm-ca"
+      - "traefik.http.services.agile-catalogue-uimm-ca.loadbalancer.server.port=3000"
+      - "traefik.http.routers.agile-catalogue-uimm-ca.tls.certresolver=letsencrypt"
+
+networks:
+  traefik-public:
+    external: true

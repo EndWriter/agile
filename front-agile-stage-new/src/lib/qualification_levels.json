@@ -1,0 +1,73 @@
+[
+  {
+    "id": 0,
+    "name": "Bac Pro : Baccalauréat Professionnel",
+    "selected": false
+  },
+  { "id": 1, "name": "Titre Pro : Titre Professionnel", "selected": false },
+  {
+    "id": 2,
+    "name": "Licence Pro : Licence Professionnelle",
+    "selected": false
+  },
+  { "id": 3, "name": "Bachelor", "selected": false },
+  { "id": 4, "name": "Ingénieur", "selected": false },
+  { "id": 5, "name": "MS : Master of Science", "selected": false },
+  {
+    "id": 6,
+    "name": "Master : Master reconnu par les universités",
+    "selected": false
+  },
+  { "id": 7, "name": "Mastère : Titre de niveau 7", "selected": false },
+  {
+    "id": 8,
+    "name": "CCPM : Certificat de Compétences Professionnelles de la Métallurgie",
+    "selected": false
+  },
+  {
+    "id": 9,
+    "name": "CQP : Certificat de Qualification Professionnelle",
+    "selected": false
+  },
+  {
+    "id": 10,
+    "name": "CQPM : Certificat de Qualification Paritaire de la Métallurgie",
+    "selected": false
+  },
+  { "id": 11, "name": "CQPI : CQP Interbranches", "selected": false },
+  {
+    "id": 12,
+    "name": "CS : Certification de Spécialisation",
+    "selected": false
+  },
+  {
+    "id": 13,
+    "name": "Ecoles UIMM : Ecole du Management ou école PSSE",
+    "selected": false
+  },
+  {
+    "id": 14,
+    "name": "BTS : Brevet de Technicien Supérieur",
+    "selected": false
+  },
+  {
+    "id": 15,
+    "name": "DCG : Diplôme de Comptabilité de de Gestion",
+    "selected": false
+  },
+  {
+    "id": 16,
+    "name": "DSCG : Diplôme Supérieur de Comptabilité de de Gestion",
+    "selected": false
+  },
+  {
+    "id": 19,
+    "name": "CAP : Certificat d'aptitude professionnelle",
+    "selected": false
+  },
+  {
+    "id": 20,
+    "name": "TITRE : Titre",
+    "selected": false
+  }
+]

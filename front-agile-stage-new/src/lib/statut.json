@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "nom": "not sent"
+  },
+  {
+    "id": 2,
+    "nom": "sent"
+  },
+  {
+    "id": 3,
+    "nom": "signed"
+  },
+  {
+    "id": 4,
+    "nom": "declined"
+  }
+]

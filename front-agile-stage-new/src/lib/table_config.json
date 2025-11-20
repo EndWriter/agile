@@ -1,0 +1,595 @@
+[
+  {
+    "id": 1,
+    "name": "Listes",
+    "icon": "",
+    "tabs": [
+      {
+        "name": "Financeurs",
+        "modal_name": "financeur",
+        "icon": "",
+        "columns": [
+          {
+            "name": "name",
+            "translated": "Nom",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "large"
+          }
+        ],
+        "route_get": "config/funders",
+        "route_create": "config/funders/create",
+        "route_update": "config/funders/update/",
+        "route_delete": "config/funders/delete/",
+        "active_creation": true,
+        "active_edition": true,
+        "active_status": false,
+        "active_search": false,
+        "active_delete": true,
+        "name_sorting": false,
+        "updated_at_sorting": false
+      },
+      {
+        "name": "Sites",
+        "modal_name": "site",
+        "icon": "map-marker-outline",
+        "columns": [
+          {
+            "name": "name",
+            "translated": "Nom",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "large"
+          },
+          {
+            "name": "adress",
+            "translated": "Adresse",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "large"
+          }
+        ],
+        "route_get": "config/sites",
+        "route_create": "config/sites/create",
+        "route_update": "config/sites/update/",
+        "route_delete": "config/sites/delete/",
+        "active_creation": true,
+        "active_edition": true,
+        "active_status": false,
+        "active_search": false,
+        "active_delete": true,
+        "name_sorting": false,
+        "updated_at_sorting": false
+      },
+      {
+        "name": "Sites administrateurs",
+        "modal_name": "site administrateur",
+        "icon": "map-marker-outline",
+        "columns": [
+          {
+            "name": "name",
+            "translated": "Nom",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "large"
+          },
+          {
+            "name": "adress",
+            "translated": "Adresse",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "large"
+          }
+        ],
+        "route_get": "config/admin_sites",
+        "route_create": "config/admin_sites/create",
+        "route_update": "config/admin_sites/update/",
+        "route_delete": "config/admin_sites/delete/",
+        "active_creation": true,
+        "active_edition": true,
+        "active_status": false,
+        "active_search": false,
+        "active_delete": true,
+        "name_sorting": false,
+        "updated_at_sorting": false
+      },
+      {
+        "name": "Certificateurs",
+        "modal_name": "certificateur",
+        "icon": "",
+        "columns": [
+          {
+            "name": "name",
+            "translated": "Nom",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "large"
+          }
+        ],
+        "route_get": "config/certifiers",
+        "route_create": "config/certifiers/create",
+        "route_update": "config/certifiers/update/",
+        "route_delete": "config/certifiers/delete/",
+        "active_creation": true,
+        "active_edition": true,
+        "active_status": false,
+        "active_search": false,
+        "active_delete": true,
+        "name_sorting": false,
+        "updated_at_sorting": false
+      },
+      {
+        "name": "Sous-domaines",
+        "modal_name": "sous-domaine",
+        "icon": "",
+        "columns": [
+          {
+            "name": "name",
+            "translated": "Nom",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "large"
+          },
+          {
+            "name": "code",
+            "translated": "Code",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "little"
+          }
+        ],
+        "route_get": "config/sub_domains",
+        "route_create": "config/sub_domains/create",
+        "route_update": "config/sub_domains/update/",
+        "route_delete": "config/sub_domains/delete/",
+        "active_creation": true,
+        "active_edition": true,
+        "active_status": false,
+        "active_search": false,
+        "active_delete": true,
+        "name_sorting": false,
+        "updated_at_sorting": false
+      },
+      {
+        "name": "Domaines",
+        "modal_name": "domaine",
+        "icon": "",
+        "columns": [
+          {
+            "name": "name",
+            "translated": "Nom",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "large"
+          },
+          {
+            "name": "code",
+            "translated": "Code",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "little"
+          },
+          {
+            "name": "logo",
+            "translated": "Logo",
+            "type": "image",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "image",
+            "width_group": "little"
+          }
+        ],
+        "route_get": "config/domains",
+        "route_create": "config/domains/create",
+        "route_update": "config/domains/update/",
+        "route_delete": "config/domains/delete/",
+        "active_creation": true,
+        "active_edition": true,
+        "active_status": false,
+        "active_search": false,
+        "active_delete": true,
+        "name_sorting": false,
+        "updated_at_sorting": false
+      },
+      {
+        "name": "Types de certification",
+        "modal_name": "type de certification",
+        "icon": "",
+        "columns": [
+          {
+            "name": "name",
+            "translated": "Nom",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "large"
+          },
+          {
+            "name": "code",
+            "translated": "Code",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "little"
+          }
+        ],
+        "route_get": "config/certification_types",
+        "route_create": "config/certification_types/create",
+        "route_update": "config/certification_types/update/",
+        "route_delete": "config/certification_types/delete/",
+        "active_creation": true,
+        "active_edition": true,
+        "active_status": false,
+        "active_search": false,
+        "active_delete": true,
+        "name_sorting": false,
+        "updated_at_sorting": false
+      },
+      {
+        "name": "Mails de contact",
+        "modal_name": "mails de contact",
+        "icon": "",
+        "columns": [
+          {
+            "name": "mail",
+            "translated": "Mail",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "large"
+          }
+        ],
+        "route_get": "config/contacts",
+        "route_create": "config/contacts/create",
+        "route_update": "config/contacts/update/",
+        "route_delete": "config/contacts/delete/",
+        "active_creation": true,
+        "active_edition": true,
+        "active_status": false,
+        "active_search": false,
+        "active_delete": true,
+        "name_sorting": false,
+        "updated_at_sorting": false
+      },
+      {
+        "name": "Pôle",
+        "modal_name": "pôle",
+        "icon": "",
+        "columns": [
+          {
+            "name": "structure_name",
+            "translated": "Nom du pôle",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "large"
+          },
+          {
+            "name": "structure_logo",
+            "translated": "Logo",
+            "type": "image",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "image",
+            "width_group": "large"
+          },
+          {
+            "name": "top_cover_image",
+            "translated": "Image du haut de couverture d’un programme",
+            "type": "image",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "image",
+            "width_group": "large"
+          },
+          {
+            "name": "bottom_cover_image",
+            "translated": "Image de bas de couverture d’un programme",
+            "type": "image",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "image",
+            "width_group": "large"
+          },
+          {
+            "name": "footer_line_1",
+            "translated": "Texte PDF footer",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "large"
+          }
+        ],
+        "route_get": "config/global",
+        "route_create": "",
+        "route_update": "config/global/update/",
+        "route_delete": "",
+        "active_creation": false,
+        "active_edition": true,
+        "active_status": false,
+        "active_search": false,
+        "active_delete": false,
+        "name_sorting": false,
+        "updated_at_sorting": false
+      },
+      {
+        "name": "Partenaires",
+        "modal_name": "partenaire",
+        "icon": "",
+        "columns": [
+          {
+            "name": "name",
+            "translated": "Nom",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "large"
+          }
+        ],
+        "route_get": "config/partners",
+        "route_create": "config/partners/create",
+        "route_update": "config/partners/update/",
+        "route_delete": "config/partners/delete/",
+        "active_creation": true,
+        "active_edition": true,
+        "active_status": false,
+        "active_search": false,
+        "active_delete": true,
+        "name_sorting": false,
+        "updated_at_sorting": false
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Noms des champs",
+    "icon": "",
+    "tabs": [
+      {
+        "name": "Champs d'un produit",
+        "modal_name": "champ",
+        "icon": "",
+        "columns": [
+          {
+            "name": "displayed_title",
+            "translated": "Titre affiché",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "little"
+          },
+          {
+            "name": "max_length",
+            "translated": "Longueur maximale",
+            "type": "number",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "number",
+            "width_group": "little"
+          },
+          {
+            "name": "default_content",
+            "translated": "Contenu par défaut",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "little"
+          },
+
+          {
+            "name": "name",
+            "translated": "Nom du champ (format : table en anglais + nom du champ, ex: product_validation)",
+            "type": "string",
+            "show_on_visualisation": false,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "large"
+          }
+        ],
+        "route_get": "products/view/form/builder",
+        "route_create": "",
+        "route_update": "config/field_types/update/",
+        "route_delete": "",
+        "active_creation": false,
+        "active_edition": false,
+        "active_status": false,
+        "active_search": false,
+        "active_delete": false,
+        "name_sorting": false,
+        "updated_at_sorting": false
+      },
+      {
+        "name": "Champs d'une formation",
+        "modal_name": "champ",
+        "icon": "",
+        "columns": [
+          {
+            "name": "displayed_title",
+            "translated": "Titre affiché",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "little"
+          },
+          {
+            "name": "max_length",
+            "translated": "Longueur maximale",
+            "type": "number",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "number",
+            "width_group": "little"
+          },
+          {
+            "name": "default_content",
+            "translated": "Contenu par défaut",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "little"
+          },
+
+          {
+            "name": "name",
+            "translated": "Nom du champ (format : table en anglais + nom du champ, ex: product_validation)",
+            "type": "string",
+            "show_on_visualisation": false,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "large"
+          }
+        ],
+        "route_get": "formations/view/form/builder",
+        "route_create": "",
+        "route_update": "config/field_types/update/",
+        "route_delete": "",
+        "active_creation": false,
+        "active_edition": false,
+        "active_status": false,
+        "active_search": false,
+        "active_delete": false,
+        "name_sorting": false,
+        "updated_at_sorting": false
+      },
+      {
+        "name": "Champs d'un module",
+        "modal_name": "champ",
+        "icon": "",
+        "columns": [
+          {
+            "name": "displayed_title",
+            "translated": "Titre affiché",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "little"
+          },
+          {
+            "name": "max_length",
+            "translated": "Longueur maximale",
+            "type": "number",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "number",
+            "width_group": "little"
+          },
+          {
+            "name": "default_content",
+            "translated": "Contenu par défaut",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "little"
+          },
+
+          {
+            "name": "name",
+            "translated": "Nom du champ (format : table en anglais + nom du champ, ex: product_validation)",
+            "type": "string",
+            "show_on_visualisation": false,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "large"
+          }
+        ],
+        "route_get": "modules/view/form/builder",
+        "route_create": "",
+        "route_update": "config/field_types/update/",
+        "route_delete": "",
+        "active_creation": false,
+        "active_edition": false,
+        "active_status": false,
+        "active_search": false,
+        "active_delete": false,
+        "name_sorting": false,
+        "updated_at_sorting": false
+      },
+      {
+        "name": "Champs personnalisables de produit",
+        "modal_name": "champ",
+        "icon": "",
+        "columns": [
+          {
+            "name": "displayed_title",
+            "translated": "Titre affiché",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "little"
+          },
+          {
+            "name": "max_length",
+            "translated": "Longueur maximale",
+            "type": "number",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "number",
+            "width_group": "little"
+          },
+          {
+            "name": "default_content",
+            "translated": "Contenu par défaut",
+            "type": "string",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "string",
+            "width_group": "little"
+          },
+          {
+            "name": "is_active",
+            "translated": "Champ actif",
+            "type": "boolean",
+            "show_on_visualisation": true,
+            "show_on_edit": true,
+            "create_input": "boolean",
+            "width_group": "little"
+          }
+        ],
+        "route_get": "config/field_types/custom",
+        "route_create": "config/type/create",
+        "route_update": "config/field_types/custom/update/",
+        "route_delete": "config/type/delete/",
+        "active_creation": false,
+        "active_edition": true,
+        "active_status": false,
+        "active_search": false,
+        "active_delete": false,
+        "name_sorting": false,
+        "updated_at_sorting": false
+      }
+    ]
+  }
+]

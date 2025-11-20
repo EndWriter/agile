@@ -1,0 +1,18 @@
+services:
+  catalogue-uimm-ca-preprod:
+    image: ${CI_REGISTRY_IMAGE}:${CI_COMMIT_SHORT_SHA}
+    container_name: ${CONTAINER_NAME}
+    networks:
+      - traefik-public
+    labels:
+      - "traefik.enable=true"
+      - "traefik.docker.network=traefik-public"
+      - "traefik.http.routers.agile-catalogue-uimm-ca-preprod.entrypoints=websecure"
+      - "traefik.http.routers.agile-catalogue-uimm-ca-preprod.rule=Host(`agile.catalogue-pole-formation-uimm-champagne-ardenne.fr`)"
+      - "traefik.http.routers.agile-catalogue-uimm-ca-preprod.service=agile-catalogue-uimm-ca-preprod"
+      - "traefik.http.services.agile-catalogue-uimm-ca-preprod.loadbalancer.server.port=3000"
+      - "traefik.http.routers.agile-catalogue-uimm-ca-preprod.tls.certresolver=letsencrypt"
+
+networks:
+  traefik-public:
+    external: true

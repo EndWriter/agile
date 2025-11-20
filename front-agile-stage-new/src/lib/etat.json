@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "nom": "publie"
+  },
+  {
+    "id": 2,
+    "nom": "valide"
+  },
+  {
+    "id": 4,
+    "nom": "brouillon"
+  },
+  {
+    "id": 3,
+    "nom": "en_cours"
+  },
+  {
+    "id": 1,
+    "nom": "archive"
+  }
+]

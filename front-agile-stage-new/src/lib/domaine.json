@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "nom": "Technologie"
+    },
+    {
+        "id": 2,
+        "nom": "Management"
+    },
+    {
+        "id": 3,
+        "nom": "Digital"
+    }
+]

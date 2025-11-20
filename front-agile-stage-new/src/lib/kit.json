@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Nom du bloc",
+    "type": "kit",
+    "public": "FI",
+    "updated_at": "2024-04-05T00:00:00.000Z",
+    "etat_id": 3,
+    "is_active": true
+  },
+  {
+    "title": "Nom du module ",
+    "type": "kit",
+    "public": "FC",
+    "updated_at": "2024-06-05T00:00:00.000Z",
+    "etat_id": 4,
+    "is_active": true
+  }
+]
